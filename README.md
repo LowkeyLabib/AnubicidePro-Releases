@@ -1,12 +1,69 @@
-# AnubicidePro
+# AnubicidePro: PokeNexus bot for Windows
 
-[Official website](https://anubicide.xyz/)
+**AnubicidePro is a PokeNexus bot for the Godot client and the original (Unity) client.** It battles with a
+hybrid AI, catches by your rules, hunts shinies, fishes, mines, trains EVs, heals and reconnects on its own.
 
-Download the latest version from **Releases** (`AnubicidePro-windows-x64.zip`), unzip it anywhere and run
-`AnubicidePro.exe`. Installed copies update themselves when a new release is published.
+[Website](https://anubicide.xyz/) ·
+[Download](https://github.com/LowkeyLabib/AnubicidePro-Releases/releases/latest/download/AnubicidePro-windows-x64.zip) ·
+[Setup guide](https://anubicide.xyz/guide) ·
+[Pricing](https://anubicide.xyz/#pricing) ·
+[Changelog](https://anubicide.xyz/changelog) ·
+[Discord](https://discord.gg/Jr63u5XFDj)
 
-You also need **Tesseract OCR** (free). See the User Guide inside the app: Quick Start → Installing Tesseract OCR.
+[![AnubicidePro, the PokeNexus bot: session dashboard](https://anubicide.xyz/assets/og-image.png)](https://anubicide.xyz/)
 
-Need a subscription? Discord **@lunaticiwnl** · **lowkeylabib@gmail.com**
+## Download
 
-© ZeroGhee
+1. Download [`AnubicidePro-windows-x64.zip`](https://github.com/LowkeyLabib/AnubicidePro-Releases/releases/latest/download/AnubicidePro-windows-x64.zip) from the latest release.
+2. Extract the whole ZIP and keep the `_internal` folder next to `AnubicidePro.exe`.
+3. Run `AnubicidePro.exe`. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
+4. Install [Tesseract OCR](https://anubicide.xyz/guide#tesseract) so the bot can read names and moves.
+5. Sign in with your subscription.
+
+Installed copies update themselves: restart the app and choose **Update now** when a new release is out.
+
+## What the PokeNexus bot does
+
+| Feature | Details |
+| --- | --- |
+| [Hybrid battle AI](https://anubicide.xyz/pokenexus-battle-tower-bot) | Reads HP and moves from the screen. Picks moves with a type chart, damage calculator and two-turn lookahead. Fast Rule mode follows your rules instead. |
+| [Grinding and auto catch](https://anubicide.xyz/pokenexus-grinding-bot) | Catch, Run, AI, Kill 1–4 or Pause for each species. Ball limit, EV targets, grass detection and Area walk. |
+| Shiny hunting | Spots shinies `[S]`, elites `[E]`, legendaries and extremely rare Pokémon, and pauses or runs instead of fighting them. |
+| [Fishing bot](https://anubicide.xyz/pokenexus-fishing-bot) | Casts, waits for a bite, hooks on the moving bar, then battles or catches. Beta on Godot. |
+| Mining | Its own activity with its own counters. Beta on Godot. |
+| Healing and revives | Potions from the Bag or hotbar. On Godot it also revives fainted teammates after battle. |
+| Login and reconnect | Clicks Log In or Connect, relaunches a stuck client and resumes the same session. |
+| Session control | Stop timer, scheduled breaks, a no-encounter pause and hotkeys (PgUp, F9, PgDn). |
+| [Battle Tower (Beta)](https://anubicide.xyz/pokenexus-battle-tower-bot) | Offline visual arena, 20-battle simulations, Team Studio with meta teams and a Smart Builder. |
+
+Works with [PokeNexus Godot](https://anubicide.xyz/pokenexus-godot-bot) and the original Poke Nexus client.
+
+## Pricing
+
+| Plan | Price | Per month |
+| --- | --- | --- |
+| 1 month | $10 | $10.00 |
+| 2 months | $18 | $9.00 |
+| 3 months | $25 | $8.33 |
+| 6 months | $45 | $7.50 |
+
+We accept cryptocurrency, Binance gift cards, Wise, Remitly and Taptap Send. **One subscription = one device.**
+To buy, message Discord **@lunaticiwnl** or email **lowkeylabib@gmail.com**. All payments are final.
+
+## Requirements
+
+- Windows 10 or 11, 64-bit
+- Microsoft Edge WebView2. It's already installed on Windows 11 and on most up-to-date Windows 10 PCs.
+- [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki) (64-bit, English)
+
+## Support
+
+Join the [Discord server](https://discord.gg/Jr63u5XFDj) or read the [setup guide](https://anubicide.xyz/guide).
+
+---
+
+AnubicidePro is an independent tool. It isn't made by, affiliated with or endorsed by PokeNexus. Automation is
+against the game's rules, so you use it at your own risk. [Terms](https://anubicide.xyz/terms) ·
+[Privacy](https://anubicide.xyz/privacy)
+
+© ZeroGhee. Made by Labib & Faiaz.
