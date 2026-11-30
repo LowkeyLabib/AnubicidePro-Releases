@@ -46,10 +46,10 @@ First-time users get a **1-day free trial** with every feature. After that:
 
 | Plan | Price | Per month |
 | --- | --- | --- |
-| 1 month | $10 | $10.00 |
-| 2 months | $18 | $9.00 |
-| 3 months | $25 | $8.33 |
-| 6 months | $45 | $7.50 |
+| 1 month | $7 | $7.00 |
+| 2 months | $12 | $6.00 |
+| 3 months (recommended) | $16 | $5.33 |
+| 6 months (best value) | $28 | $4.67 |
 
 We accept cryptocurrency, Binance gift cards, Wise, Remitly and Taptap Send. **One subscription = one device.**
 To buy, message Discord **@lunaticiwnl** or email **lowkeylabib@gmail.com**. All payments are final.
