@@ -3,6 +3,8 @@
 **AnubicidePro is a PokeNexus bot for the Godot client and the original (Unity) client.** It battles with a
 hybrid AI, catches by your rules, hunts shinies, fishes, mines, trains EVs, heals and reconnects on its own.
 
+**New users get a 1-day free trial.** Message Discord **@lunaticiwnl** or email **lowkeylabib@gmail.com** to start it.
+
 [Website](https://anubicide.xyz/) ·
 [Download](https://github.com/LowkeyLabib/AnubicidePro-Releases/releases/latest/download/AnubicidePro-windows-x64.zip) ·
 [Setup guide](https://anubicide.xyz/guide) ·
@@ -18,7 +20,7 @@ hybrid AI, catches by your rules, hunts shinies, fishes, mines, trains EVs, heal
 2. Extract the whole ZIP and keep the `_internal` folder next to `AnubicidePro.exe`.
 3. Run `AnubicidePro.exe`. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
 4. Install [Tesseract OCR](https://anubicide.xyz/guide#tesseract) so the bot can read names and moves.
-5. Sign in with your subscription.
+5. Sign in with your subscription, or your 1-day free trial if you're new.
 
 Installed copies update themselves: restart the app and choose **Update now** when a new release is out.
 
@@ -39,6 +41,8 @@ Installed copies update themselves: restart the app and choose **Update now** wh
 Works with [PokeNexus Godot](https://anubicide.xyz/pokenexus-godot-bot) and the original Poke Nexus client.
 
 ## Pricing
+
+First-time users get a **1-day free trial** with every feature. After that:
 
 | Plan | Price | Per month |
 | --- | --- | --- |
