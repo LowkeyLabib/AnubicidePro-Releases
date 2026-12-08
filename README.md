@@ -30,8 +30,8 @@ Installed copies update themselves: restart the app and choose **Update now** wh
 | --- | --- |
 | [Hybrid battle AI](https://anubicide.xyz/pokenexus-battle-tower-bot) | Reads HP and moves from the screen. Picks moves with a type chart, damage calculator and two-turn lookahead. Fast Rule mode follows your rules instead. |
 | [Grinding and auto catch](https://anubicide.xyz/pokenexus-grinding-bot) | Catch, Run, AI, Kill 1–4 or Pause for each species. Ball limit, EV targets, grass detection and Area walk. |
-| Shiny hunting | Spots shinies `[S]`, elites `[E]`, legendaries and extremely rare Pokémon, and pauses or runs instead of fighting them. |
-| [Fishing bot](https://anubicide.xyz/pokenexus-fishing-bot) | Casts, waits for a bite, hooks on the moving bar, then battles or catches. Beta on Godot. |
+| Shiny hunting | Spots shinies, elites, legendaries and extremely rare Pokémon, and handles them by the rules you set. |
+| [Fishing bot](https://anubicide.xyz/pokenexus-fishing-bot) | Casts, waits for a bite, hooks it on time, then battles or catches. Beta on Godot. |
 | Mining | Its own activity with its own counters. Beta on Godot. |
 | Healing and revives | Potions from the Bag or hotbar. On Godot it also revives fainted teammates after battle. |
 | Login and reconnect | Clicks Log In or Connect, relaunches a stuck client and resumes the same session. |
