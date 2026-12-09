@@ -1,7 +1,8 @@
-# AnubicidePro: PokeNexus bot for Windows
+# AnubicidePro: PokeNexus bot & macro for Windows
 
-**AnubicidePro is a PokeNexus bot for the Godot client and the original (Unity) client.** It battles with a
-hybrid AI, catches by your rules, hunts shinies, fishes, mines, trains EVs, heals and reconnects on its own.
+**AnubicidePro is a PokeNexus bot and macro for Windows.** It works with the Godot client, the original (Unity)
+client and Browser mode. The bot battles with a hybrid AI, auto catches by your rules, hunts shinies, fishes, mines,
+trains EVs, heals and reconnects on its own.
 
 **New users get a 1-day free trial.** Message Discord **@lunaticiwnl** or email **lowkeylabib@gmail.com** to start it.
 
@@ -12,7 +13,7 @@ hybrid AI, catches by your rules, hunts shinies, fishes, mines, trains EVs, heal
 [Changelog](https://anubicide.xyz/changelog) ·
 [Discord](https://discord.gg/Jr63u5XFDj)
 
-[![AnubicidePro, the PokeNexus bot: session dashboard](https://anubicide.xyz/assets/og-image.png)](https://anubicide.xyz/)
+[![AnubicidePro, the PokeNexus bot: session dashboard](https://anubicide.xyz/assets/og-image.png?v=2464a7a2)](https://anubicide.xyz/)
 
 ## Download
 
@@ -30,15 +31,19 @@ Installed copies update themselves: restart the app and choose **Update now** wh
 | --- | --- |
 | [Hybrid battle AI](https://anubicide.xyz/pokenexus-battle-tower-bot) | Reads HP and moves from the screen. Picks moves with a type chart, damage calculator and two-turn lookahead. Fast Rule mode follows your rules instead. |
 | [Grinding and auto catch](https://anubicide.xyz/pokenexus-grinding-bot) | Catch, Run, AI, Kill 1–4 or Pause for each species. Ball limit, EV targets, grass detection and Area walk. |
+| Auto Battle | You walk around yourself and the bot fights every battle with Hybrid AI. |
 | Shiny hunting | Spots shinies, elites, legendaries and extremely rare Pokémon, and handles them by the rules you set. |
 | [Fishing bot](https://anubicide.xyz/pokenexus-fishing-bot) | Casts, waits for a bite, hooks it on time, then battles or catches. Beta on Godot. |
 | Mining | Its own activity with its own counters. Beta on Godot. |
 | Healing and revives | Potions from the Bag or hotbar. On Godot it also revives fainted teammates after battle. |
+| Browser mode (Beta) | Play the browser game inside AnubicidePro and keep using your PC while the bot runs. |
+| Discord alerts (Beta) | A private Discord message when something rare shows up or the bot stops. |
 | Login and reconnect | Clicks Log In or Connect, relaunches a stuck client and resumes the same session. |
 | Session control | Stop timer, scheduled breaks, a no-encounter pause and hotkeys (PgUp, F9, PgDn). |
 | [Battle Tower (Beta)](https://anubicide.xyz/pokenexus-battle-tower-bot) | Offline visual arena, 20-battle simulations, Team Studio with meta teams and a Smart Builder. |
 
-Works with [PokeNexus Godot](https://anubicide.xyz/pokenexus-godot-bot) and the original Poke Nexus client.
+Works with [PokeNexus Godot](https://anubicide.xyz/pokenexus-godot-bot), the original Poke Nexus client and Browser mode.
+Looking for a PokeNexus macro? See [how the bot compares to a simple macro](https://anubicide.xyz/pokenexus-macro).
 
 ## Pricing
 
